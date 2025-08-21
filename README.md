@@ -1,0 +1,1 @@
+# 3d-ayt-geometri-soru-bankasi-2026
